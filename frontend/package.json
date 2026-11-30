@@ -18,7 +18,7 @@
     "@vue-leaflet/vue-leaflet": "^0.10.1",
     "axios": "^1.21.1",
     "leaflet": "^1.9.4",
-    "leaflet.markercluster": "^1.5.3",
+    "leaflet.markercluster": "^2.0.0",
     "pinia": "^4.1.0",
     "vue": "^3.5.46"
   },
