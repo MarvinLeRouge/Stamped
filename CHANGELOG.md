@@ -21,6 +21,7 @@ To regenerate locally, run `npx --yes git-cliff --config cliff.toml --output CHA
 - *(ci)* Add pip-audit to dev dependencies
 - *(frontend)* Bump vitest to resolve npm audit vulnerabilities
 - *(frontend)* Resolve critical and high npm audit vulnerabilities (FIX-001)
+- *(deps)* Patch the critical cross-spawn advisory (FIX-002)
 
 ### 📚 Documentation
 

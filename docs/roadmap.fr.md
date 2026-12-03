@@ -37,6 +37,7 @@
 ## Section 4 - Maintenance
 
 - [x] FIX-001 - Corriger les vulnérabilités npm audit critical et high du frontend
+- [x] FIX-002 - Corriger l'avis critique cross-spawn (GHSA-ghv9-86vm-4v8m, injection de commande sous Windows) dans le lockfile frontend : cross-spawn 7.0.6 -> 7.1.2, lockfile seulement, la porte d'audit de la CI allait faire échouer chaque PR
 - [x] CHORE-001 - Homogénéiser Python 3.14, lockfile uv et Dependabot
 - [x] CHORE-002 - Grouper les mises à jour vitest et ignorer TypeScript 7 dans Dependabot
 - [x] CI-001 - Lancer la CI sur la PR du bot changelog pour que son auto-merge aboutisse
