@@ -154,7 +154,7 @@ watch(filterOrphan, () => {
 
 .all-photos__filter {
   background: none;
-  border: 1px solid var(--border-strong);
+  border: 1px solid var(--border-control);
   border-radius: 3px;
   color: var(--text-muted);
   cursor: pointer;
@@ -165,12 +165,12 @@ watch(filterOrphan, () => {
 
 .all-photos__filter:hover {
   color: var(--text-soft);
-  border-color: var(--border-strong);
+  border-color: var(--border-control-hover);
 }
 
 .all-photos__filter--active {
   background: var(--surface-active);
-  border-color: var(--border-strong);
+  border-color: var(--border-control-active);
   color: var(--text);
 }
 
@@ -191,7 +191,7 @@ watch(filterOrphan, () => {
   align-items: center;
   gap: 0.5rem;
   padding: 0.4rem 0.6rem;
-  border-bottom: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-row-deep);
   cursor: pointer;
   transition: background 0.15s;
 }
@@ -235,7 +235,7 @@ watch(filterOrphan, () => {
 
 .all-photos__date {
   font-size: 0.8rem;
-  color: var(--text-muted);
+  color: var(--text-dim);
   line-height: 1.3;
   word-break: break-all;
 }
@@ -249,12 +249,12 @@ watch(filterOrphan, () => {
 }
 
 .all-photos__tag--orphan {
-  background: color-mix(in srgb, var(--warning) 13.3%, transparent);
+  background: var(--warning-bg);
   color: var(--warning);
 }
 
 .all-photos__tag--noquest {
-  background: color-mix(in srgb, var(--info) 13.3%, transparent);
+  background: var(--info-bg);
   color: var(--info);
 }
 </style>

@@ -232,7 +232,7 @@ watch(
 }
 
 .elev-area {
-  fill: color-mix(in srgb, var(--accent) 13.3%, transparent);
+  fill: var(--accent-fill);
 }
 
 .elev-line {
@@ -263,14 +263,14 @@ watch(
 }
 
 .elev-cursor {
-  stroke: var(--text-soft);
+  stroke: var(--chart-cursor);
   stroke-width: 1.5;
   stroke-dasharray: 3 2;
   vector-effect: non-scaling-stroke;
 }
 
 .elev-tooltip {
-  fill: var(--text-soft);
+  fill: var(--chart-cursor);
   font-size: 10px;
   font-family: monospace;
 }

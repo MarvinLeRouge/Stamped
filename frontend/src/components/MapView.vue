@@ -287,7 +287,7 @@ watch(
   justify-content: center;
   background: var(--control-bg-hover);
   border-radius: 4px;
-  color: var(--control-text-muted);
+  color: var(--control-text-faint);
   font-size: 0.8rem;
 }
 </style>

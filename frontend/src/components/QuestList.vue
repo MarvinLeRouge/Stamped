@@ -85,7 +85,7 @@ function label(name: string | null, autoName: string): string {
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--text-soft);
+  color: var(--text-label);
   padding: 0.75rem 1rem 0.5rem;
   border-bottom: 1px solid var(--border);
 }
@@ -109,7 +109,7 @@ function label(name: string | null, autoName: string): string {
 .quest-list__item {
   padding: 0.6rem 1rem;
   cursor: pointer;
-  border-bottom: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-row);
   transition: background 0.15s;
 }
 

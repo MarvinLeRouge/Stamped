@@ -19,33 +19,50 @@
   --border: #2a2a4e;
   --border-subtle: #1e1e38;
   --border-strong: #4a4a8e;
+  --border-row: #232340;
+  --border-row-deep: #1a1a30;
+  --border-control: #3a3a5e;
+  --border-control-hover: #5a5a8e;
+  --border-control-active: #6a6aae;
 
   /* Text */
   --text: #ffffff;
   --text-soft: #cccccc;
   --text-muted: #888888;
   --text-faint: #666666;
+  --text-label: #aaaaaa;
+  --text-dim: #999999;
+  --chart-cursor: #e2e8f0;
 
   /* Accent and status */
-  --accent: #e85d04;
   --warning: #f59e0b;
+  --warning-text: #fbbf24;
+  --warning-bg: #f59e0b22;
   --info: #818cf8;
+  --info-bg: #6366f122;
   --success: #4ade80;
+  --on-success: #000000;
   --error: #f87171;
-  --danger: #c0392b;
+  --error-hover: #ff6b6b;
   --danger-bg: #2a1a1e;
   --danger-bg-active: #3b1a22;
   --danger-text: #e06c75;
 
-  /* Theme-independent: map controls and popups follow Leaflet's light chrome */
+  /*
+   * Theme-independent (no light override): the brand accent and danger hues,
+   * and the map controls and popups, which follow Leaflet's light chrome.
+   */
+  --accent: #e85d04;
+  --accent-fill: #e85d0422;
+  --danger: #c0392b;
   --on-dark: #ffffff;
-  --on-success: #000000;
   --control-bg: #ffffff;
   --control-bg-hover: #f0f0f0;
   --control-border: #cccccc;
   --control-border-hover: #999999;
   --control-text: #333333;
   --control-text-muted: #555555;
+  --control-text-faint: #888888;
   --control-active-bg: #1a1a2e;
   --shadow: rgba(0, 0, 0, 0.2);
   --overlay: rgba(0, 0, 0, 0.6);
@@ -65,15 +82,29 @@
   --border: #d3d7e2;
   --border-subtle: #e6e8ef;
   --border-strong: #7c8199;
+  --border-row: #e6e8ef;
+  --border-row-deep: #eceef4;
+  --border-control: #868b9f;
+  --border-control-hover: #5c6280;
+  --border-control-active: #3d4054;
 
   --text: #1a1a2e;
   --text-soft: #33364a;
   --text-muted: #555866;
   --text-faint: #5c5f6e;
+  --text-label: #3d4054;
+  --text-dim: #555866;
+  --chart-cursor: #33364a;
 
   --warning: #92400e;
+  --warning-text: #92400e;
+  --warning-bg: #92400e22;
   --info: #4338ca;
+  --info-bg: #4338ca22;
+  --success: #15803d;
+  --on-success: #ffffff;
   --error: #b91c1c;
+  --error-hover: #991b1b;
   --danger-bg: #fdecea;
   --danger-bg-active: #f9d0cb;
   --danger-text: #b42318;

@@ -37,6 +37,6 @@ onMounted(() => store.fetch())
 }
 
 .status-warn {
-  color: var(--warning);
+  color: var(--warning-text);
 }
 </style>

@@ -28,25 +28,39 @@ Les valeurs sombres sont sur `:root` ; les valeurs claires les remplacent sous `
 | `--surface-active` | `#3b3b6e` | `#ccd1e2` | Élément sélectionné, filtre actif |
 | `--surface-input` | `#1e1e38` | `#ffffff` | Champs de saisie |
 | `--border` | `#2a2a4e` | `#d3d7e2` | Bordures de panneaux, grille du graphique |
-| `--border-subtle` | `#1e1e38` | `#e6e8ef` | Séparateurs de lignes |
-| `--border-strong` | `#4a4a8e` | `#7c8199` | Bordures des champs et filtres |
+| `--border-subtle` | `#1e1e38` | `#e6e8ef` | Séparateurs de lignes storyline et sans quest |
+| `--border-strong` | `#4a4a8e` | `#7c8199` | Bordure des champs de saisie |
+| `--border-row` | `#232340` | `#e6e8ef` | Séparateurs de lignes de la liste des quests |
+| `--border-row-deep` | `#1a1a30` | `#eceef4` | Séparateurs de lignes de toutes les photos |
+| `--border-control` | `#3a3a5e` | `#868b9f` | Bordure des boutons de filtre |
+| `--border-control-hover` | `#5a5a8e` | `#5c6280` | Bordure des boutons de filtre au survol |
+| `--border-control-active` | `#6a6aae` | `#3d4054` | Bordure du filtre actif |
 | `--text` | `#ffffff` | `#1a1a2e` | Texte principal |
-| `--text-soft` | `#cccccc` | `#33364a` | Titres de panneaux, curseur du graphique |
+| `--text-soft` | `#cccccc` | `#33364a` | Titres de panneaux |
 | `--text-muted` | `#888888` | `#555866` | Texte secondaire, métadonnées |
 | `--text-faint` | `#666666` | `#5c5f6e` | Index, libellés du graphique |
-| `--accent` | `#e85d04` | `#e85d04` | État actif, trace GPX, courbe d'élévation, anneau de focus |
-| `--warning` | `#f59e0b` | `#92400e` | Marques et compteurs d'orphelines |
-| `--info` | `#818cf8` | `#4338ca` | Étiquette "sans quest" |
-| `--success` | `#4ade80` | `#4ade80` | Badge GPX |
-| `--error` | `#f87171` | `#b91c1c` | Messages d'erreur, survol de suppression |
-| `--danger` | `#c0392b` | `#c0392b` | Bordures des actions destructives |
+| `--text-label` | `#aaaaaa` | `#3d4054` | Titre de la liste des quests, survol du bouton d'édition |
+| `--text-dim` | `#999999` | `#555866` | Dates des photos |
+| `--chart-cursor` | `#e2e8f0` | `#33364a` | Curseur et infobulle d'élévation |
+| `--warning` | `#f59e0b` | `#92400e` | Marques et étiquettes d'orphelines |
+| `--warning-text` | `#fbbf24` | `#92400e` | Compteur d'orphelines de la barre d'outils |
+| `--warning-bg` | `#f59e0b22` | `#92400e22` | Fond de l'étiquette orpheline |
+| `--info` | `#818cf8` | `#4338ca` | Texte de l'étiquette "sans quest" |
+| `--info-bg` | `#6366f122` | `#4338ca22` | Fond de l'étiquette "sans quest" |
+| `--success` | `#4ade80` | `#15803d` | Fond du badge GPX |
+| `--on-success` | `#000000` | `#ffffff` | Texte du badge GPX |
+| `--error` | `#f87171` | `#b91c1c` | Messages d'erreur |
+| `--error-hover` | `#ff6b6b` | `#991b1b` | Bouton de suppression au survol |
 | `--danger-bg` | `#2a1a1e` | `#fdecea` | Fond de survol des actions destructives |
 | `--danger-bg-active` | `#3b1a22` | `#f9d0cb` | Bouton de placement actif |
 | `--danger-text` | `#e06c75` | `#b42318` | Bouton de suppression |
+| `--accent` | `#e85d04` | `#e85d04` | État actif, trace GPX, courbe d'élévation, anneau de focus |
+| `--accent-fill` | `#e85d0422` | `#e85d0422` | Remplissage de la zone d'élévation |
+| `--danger` | `#c0392b` | `#c0392b` | Bordures des actions destructives |
 
-Les tokens indépendants du thème (`--on-dark`, `--on-success`, `--control-*`, `--shadow`, `--overlay`, `--backdrop`) couvrent les contrôles de la carte, les popups Leaflet et le fond de la lightbox. Ils gardent l'habillage clair de Leaflet dans les deux thèmes, la carte se lit donc de la même façon.
+`--accent`, `--accent-fill` et `--danger` gardent une seule valeur dans les deux thèmes. Les autres tokens indépendants du thème (`--on-dark`, `--control-*`, `--shadow`, `--overlay`, `--backdrop`) couvrent les contrôles de la carte, les popups Leaflet et le fond de la lightbox. Ils gardent l'habillage clair de Leaflet dans les deux thèmes, la carte se lit donc de la même façon.
 
-Les tokens de texte clairs respectent le WCAG AA (4.5:1) sur toutes les surfaces claires. `--accent` n'est jamais utilisé comme texte : il ne colore que des bordures, traits et remplissages (3.3:1 sur les panneaux clairs, suffisant pour une UI non textuelle). En sombre, `--text-faint` (#666) garde sa valeur actuelle et reste sous 4.5:1 sur les panneaux.
+Les tokens de texte clairs respectent le WCAG AA (4.5:1) sur toutes les surfaces claires. `--accent` n'est jamais utilisé comme texte : il ne colore que des bordures, traits et remplissages (3.3:1 sur les panneaux clairs, suffisant pour une UI non textuelle ; l'anneau de focus fait 3.5:1 sur blanc). Un test vérifie que chaque token hors de la liste indépendante du thème a une valeur claire. Les valeurs sombres sont la palette d'origine, inchangée : `--text-faint` (#666) et `--text-muted` (#888) restent sous 4.5:1 sur certains panneaux sombres.
 
 ## Typographie
 

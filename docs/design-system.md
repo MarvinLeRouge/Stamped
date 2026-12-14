@@ -28,25 +28,39 @@ Dark values sit on `:root`; light values override them under `[data-theme='light
 | `--surface-active` | `#3b3b6e` | `#ccd1e2` | Selected item, active filter |
 | `--surface-input` | `#1e1e38` | `#ffffff` | Text inputs |
 | `--border` | `#2a2a4e` | `#d3d7e2` | Panel borders, chart grid |
-| `--border-subtle` | `#1e1e38` | `#e6e8ef` | List row separators |
-| `--border-strong` | `#4a4a8e` | `#7c8199` | Input and filter borders |
+| `--border-subtle` | `#1e1e38` | `#e6e8ef` | Storyline and unquested row separators |
+| `--border-strong` | `#4a4a8e` | `#7c8199` | Text input border |
+| `--border-row` | `#232340` | `#e6e8ef` | Quest list row separators |
+| `--border-row-deep` | `#1a1a30` | `#eceef4` | All-photos row separators |
+| `--border-control` | `#3a3a5e` | `#868b9f` | Filter button border |
+| `--border-control-hover` | `#5a5a8e` | `#5c6280` | Filter button border on hover |
+| `--border-control-active` | `#6a6aae` | `#3d4054` | Active filter border |
 | `--text` | `#ffffff` | `#1a1a2e` | Primary text |
-| `--text-soft` | `#cccccc` | `#33364a` | Panel titles, chart cursor |
+| `--text-soft` | `#cccccc` | `#33364a` | Panel titles |
 | `--text-muted` | `#888888` | `#555866` | Secondary text, metadata |
 | `--text-faint` | `#666666` | `#5c5f6e` | Indexes, chart labels |
-| `--accent` | `#e85d04` | `#e85d04` | Active state, GPX trace, elevation line, focus ring |
-| `--warning` | `#f59e0b` | `#92400e` | Orphan marks and counts |
-| `--info` | `#818cf8` | `#4338ca` | "sans quest" tag |
-| `--success` | `#4ade80` | `#4ade80` | GPX badge |
-| `--error` | `#f87171` | `#b91c1c` | Error messages, delete hover |
-| `--danger` | `#c0392b` | `#c0392b` | Destructive action borders |
+| `--text-label` | `#aaaaaa` | `#3d4054` | Quest list title, edit button hover |
+| `--text-dim` | `#999999` | `#555866` | Photo dates |
+| `--chart-cursor` | `#e2e8f0` | `#33364a` | Elevation cursor and tooltip |
+| `--warning` | `#f59e0b` | `#92400e` | Orphan marks and tags |
+| `--warning-text` | `#fbbf24` | `#92400e` | Orphan count in the toolbar |
+| `--warning-bg` | `#f59e0b22` | `#92400e22` | Orphan tag background |
+| `--info` | `#818cf8` | `#4338ca` | "sans quest" tag text |
+| `--info-bg` | `#6366f122` | `#4338ca22` | "sans quest" tag background |
+| `--success` | `#4ade80` | `#15803d` | GPX badge background |
+| `--on-success` | `#000000` | `#ffffff` | GPX badge text |
+| `--error` | `#f87171` | `#b91c1c` | Error messages |
+| `--error-hover` | `#ff6b6b` | `#991b1b` | Delete button on hover |
 | `--danger-bg` | `#2a1a1e` | `#fdecea` | Destructive action hover background |
 | `--danger-bg-active` | `#3b1a22` | `#f9d0cb` | Active placement button |
 | `--danger-text` | `#e06c75` | `#b42318` | Delete button |
+| `--accent` | `#e85d04` | `#e85d04` | Active state, GPX trace, elevation line, focus ring |
+| `--accent-fill` | `#e85d0422` | `#e85d0422` | Elevation area fill |
+| `--danger` | `#c0392b` | `#c0392b` | Destructive action borders |
 
-Theme-independent tokens (`--on-dark`, `--on-success`, `--control-*`, `--shadow`, `--overlay`, `--backdrop`) cover the map controls, Leaflet popups and the lightbox backdrop. They stay on Leaflet's light chrome in both themes, so the map reads the same either way.
+`--accent`, `--accent-fill` and `--danger` keep one value in both themes. The other theme-independent tokens (`--on-dark`, `--control-*`, `--shadow`, `--overlay`, `--backdrop`) cover the map controls, Leaflet popups and the lightbox backdrop. They stay on Leaflet's light chrome in both themes, so the map reads the same either way.
 
-Light text tokens meet WCAG AA (4.5:1) on every light surface. `--accent` is never used as text: it only colors borders, strokes and fills (3.3:1 on light panels, enough for non-text UI). In dark mode `--text-faint` (#666) keeps today's value and stays below 4.5:1 on the panels.
+Light text tokens meet WCAG AA (4.5:1) on every light surface. `--accent` is never used as text: it only colors borders, strokes and fills (3.3:1 on light panels, enough for non-text UI; the focus ring is 3.5:1 on white). A test checks that every token outside the theme-independent list has a light value. Dark values are the original palette, unchanged: `--text-faint` (#666) and `--text-muted` (#888) stay below 4.5:1 on some dark panels.
 
 ## Typography
 

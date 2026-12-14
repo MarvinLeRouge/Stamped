@@ -253,7 +253,7 @@ watch(
 }
 
 .storyline__edit-btn:hover {
-  color: var(--text-soft);
+  color: var(--text-label);
 }
 
 .storyline__name-input {
@@ -342,7 +342,7 @@ watch(
 
 .storyline__date {
   font-size: 0.8rem;
-  color: var(--text-muted);
+  color: var(--text-dim);
   line-height: 1.3;
   word-break: break-all;
 }
@@ -400,6 +400,6 @@ watch(
 .storyline__action-btn--danger:hover {
   background: var(--danger-bg);
   border-color: var(--danger);
-  color: var(--error);
+  color: var(--error-hover);
 }
 </style>
