@@ -10,10 +10,10 @@ const themeStore = useThemeStore()
     class="theme-toggle"
     aria-label="Light theme"
     :aria-pressed="themeStore.theme === 'light'"
-    :title="themeStore.theme === 'light' ? 'Switch to dark theme' : 'Switch to light theme'"
+    title="Light theme"
     @click="themeStore.toggle()"
   >
-    {{ themeStore.theme === 'light' ? '☾' : '☀' }}
+    <span aria-hidden="true">{{ themeStore.theme === 'light' ? '☾' : '☀' }}</span>
   </button>
 </template>
 

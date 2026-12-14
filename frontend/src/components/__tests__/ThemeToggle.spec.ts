@@ -15,6 +15,13 @@ describe('ThemeToggle', () => {
     const button = mount(ThemeToggle).find('button')
     expect(button.attributes('aria-label')).toBe('Light theme')
     expect(button.attributes('aria-pressed')).toBe('false')
+    expect(button.attributes('title')).toBe('Light theme')
+  })
+
+  it('hides the decorative glyph from screen readers', () => {
+    const glyph = mount(ThemeToggle).find('button span')
+    expect(glyph.attributes('aria-hidden')).toBe('true')
+    expect(glyph.text()).not.toBe('')
   })
 
   it('clicking toggles the theme and updates aria-pressed', async () => {

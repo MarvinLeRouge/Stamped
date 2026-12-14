@@ -24,6 +24,7 @@ To regenerate locally, run `npx --yes git-cliff --config cliff.toml --output CHA
 - *(frontend)* Resolve critical and high npm audit vulnerabilities (FIX-001)
 - *(deps)* Patch the critical cross-spawn advisory (FIX-002)
 - *(theme)* Restore the exact dark palette and give every themed token a light value (FEAT-007)
+- *(theme)* Follow system theme changes and tidy the toggle accessibility (FEAT-007)
 
 ### 🚜 Refactor
 

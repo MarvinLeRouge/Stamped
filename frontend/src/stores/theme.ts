@@ -14,8 +14,10 @@ function storedTheme(): Theme | null {
   }
 }
 
+const SYSTEM_LIGHT_QUERY = '(prefers-color-scheme: light)'
+
 function systemTheme(): Theme {
-  return window.matchMedia?.('(prefers-color-scheme: light)').matches ? 'light' : 'dark'
+  return window.matchMedia?.(SYSTEM_LIGHT_QUERY).matches ? 'light' : 'dark'
 }
 
 /** Stored choice if any, otherwise the system preference (dark when unknown). */
@@ -30,6 +32,13 @@ export function applyTheme(theme: Theme): void {
 
 export const useThemeStore = defineStore('theme', () => {
   const theme = ref<Theme>(resolveTheme())
+
+  // Follow OS theme changes until the user picks a theme with the toggle.
+  window.matchMedia?.(SYSTEM_LIGHT_QUERY).addEventListener?.('change', (event) => {
+    if (storedTheme() !== null) return
+    theme.value = event.matches ? 'light' : 'dark'
+    applyTheme(theme.value)
+  })
 
   function toggle(): void {
     theme.value = theme.value === 'dark' ? 'light' : 'dark'
