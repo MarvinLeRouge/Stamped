@@ -116,19 +116,19 @@ watch(
 .unquested {
   min-width: 180px;
   max-width: 280px;
-  background: #111128;
-  color: white;
+  background: var(--bg-panel);
+  color: var(--text);
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  border-left: 1px solid #2a2a4e;
+  border-left: 1px solid var(--border);
 }
 
 .unquested__header {
   display: flex;
   align-items: center;
   padding: 0.55rem 0.75rem 0.45rem;
-  border-bottom: 1px solid #2a2a4e;
+  border-bottom: 1px solid var(--border);
   flex-shrink: 0;
   min-height: 2.1rem;
 }
@@ -137,13 +137,13 @@ watch(
   font-size: 0.8rem;
   font-weight: 600;
   letter-spacing: 0.05em;
-  color: #ccc;
+  color: var(--text-soft);
 }
 
 .unquested__msg {
   padding: 0.75rem 1rem;
   font-size: 0.8rem;
-  color: #888;
+  color: var(--text-muted);
 }
 
 .unquested__list {
@@ -157,7 +157,7 @@ watch(
   align-items: center;
   gap: 0.5rem;
   padding: 0.4rem 0.6rem;
-  border-bottom: 1px solid #1e1e38;
+  border-bottom: 1px solid var(--border-subtle);
 }
 
 .unquested__thumb-wrap {
@@ -176,13 +176,13 @@ watch(
 .unquested__thumb--pending {
   width: 56px;
   height: 42px;
-  background: #2a2a4e;
+  background: var(--surface);
   border-radius: 3px;
   display: flex;
   align-items: center;
   justify-content: center;
   font-size: 0.8rem;
-  color: #666;
+  color: var(--text-faint);
   cursor: default;
 }
 
@@ -196,7 +196,7 @@ watch(
 
 .unquested__date {
   font-size: 0.8rem;
-  color: #999;
+  color: var(--text-muted);
   line-height: 1.3;
   word-break: break-all;
 }
@@ -231,8 +231,8 @@ watch(
 }
 
 .unquested__action-btn--pin:hover {
-  border-color: #c0392b;
-  background: #2a1a1e;
+  border-color: var(--danger);
+  background: var(--danger-bg);
 }
 
 .unquested__action-btn--pin.unquested__action-btn--placed {
@@ -241,18 +241,18 @@ watch(
 
 .unquested__action-btn--active {
   opacity: 1;
-  background: #3b1a22;
-  border-color: #c0392b;
+  background: var(--danger-bg-active);
+  border-color: var(--danger);
 }
 
 .unquested__action-btn--danger {
-  color: #e06c75;
+  color: var(--danger-text);
   font-weight: 700;
 }
 
 .unquested__action-btn--danger:hover {
-  background: #2a1a1e;
-  border-color: #c0392b;
-  color: #ff6b6b;
+  background: var(--danger-bg);
+  border-color: var(--danger);
+  color: var(--error);
 }
 </style>

@@ -84,8 +84,8 @@ body,
   align-items: center;
   gap: 1.5rem;
   padding: 0.5rem 1rem;
-  background: #1a1a2e;
-  color: white;
+  background: var(--bg);
+  color: var(--text);
   flex-shrink: 0;
   z-index: 1000;
 }
@@ -126,25 +126,25 @@ body,
   bottom: 2rem;
   right: 4.5rem;
   z-index: 1000;
-  background: white;
-  border: 1px solid #ccc;
+  background: var(--control-bg);
+  border: 1px solid var(--control-border);
   border-radius: 4px;
-  color: #333;
+  color: var(--control-text);
   cursor: pointer;
   font-size: 0.75rem;
   font-weight: 700;
   padding: 4px 8px;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 1px 3px var(--shadow);
   transition: all 0.15s;
 }
 
 .elevation-toggle:hover {
-  background: #f0f0f0;
+  background: var(--control-bg-hover);
 }
 
 .elevation-toggle--active {
-  background: #1a1a2e;
-  border-color: #1a1a2e;
-  color: white;
+  background: var(--control-active-bg);
+  border-color: var(--control-active-bg);
+  color: var(--on-dark);
 }
 </style>

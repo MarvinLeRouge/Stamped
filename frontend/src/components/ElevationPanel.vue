@@ -213,8 +213,8 @@ watch(
 .elevation-panel {
   height: 160px;
   flex-shrink: 0;
-  background: #0e0e22;
-  border-top: 1px solid #2a2a4e;
+  background: var(--bg-deep);
+  border-top: 1px solid var(--border);
   overflow: hidden;
 }
 
@@ -232,45 +232,45 @@ watch(
 }
 
 .elev-area {
-  fill: #e85d0422;
+  fill: color-mix(in srgb, var(--accent) 13.3%, transparent);
 }
 
 .elev-line {
   fill: none;
-  stroke: #e85d04;
+  stroke: var(--accent);
   stroke-width: 1.5;
   vector-effect: non-scaling-stroke;
 }
 
 .elev-grid {
-  stroke: #2a2a4e;
+  stroke: var(--border);
   stroke-width: 1;
   vector-effect: non-scaling-stroke;
 }
 
 .elev-label-y {
-  fill: #666;
+  fill: var(--text-faint);
   font-size: 9px;
   text-anchor: end;
   font-family: monospace;
 }
 
 .elev-label-x {
-  fill: #666;
+  fill: var(--text-faint);
   font-size: 9px;
   text-anchor: middle;
   font-family: monospace;
 }
 
 .elev-cursor {
-  stroke: #e2e8f0;
+  stroke: var(--text-soft);
   stroke-width: 1.5;
   stroke-dasharray: 3 2;
   vector-effect: non-scaling-stroke;
 }
 
 .elev-tooltip {
-  fill: #e2e8f0;
+  fill: var(--text-soft);
   font-size: 10px;
   font-family: monospace;
 }

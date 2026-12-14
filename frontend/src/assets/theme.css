@@ -1,0 +1,49 @@
+/*
+ * Theme tokens: the only place in the frontend where color values live.
+ * Components use var(--token); see docs/design-system.md for the token table.
+ */
+:root {
+  /* Surfaces */
+  --bg: #1a1a2e;
+  --bg-panel: #111128;
+  --bg-deep: #0e0e22;
+  --surface: #2a2a4e;
+  --surface-active: #3b3b6e;
+  --surface-input: #1e1e38;
+
+  /* Borders */
+  --border: #2a2a4e;
+  --border-subtle: #1e1e38;
+  --border-strong: #4a4a8e;
+
+  /* Text */
+  --text: #ffffff;
+  --text-soft: #cccccc;
+  --text-muted: #888888;
+  --text-faint: #666666;
+
+  /* Accent and status */
+  --accent: #e85d04;
+  --warning: #f59e0b;
+  --info: #818cf8;
+  --success: #4ade80;
+  --error: #f87171;
+  --danger: #c0392b;
+  --danger-bg: #2a1a1e;
+  --danger-bg-active: #3b1a22;
+  --danger-text: #e06c75;
+
+  /* Theme-independent: map controls and popups follow Leaflet's light chrome */
+  --on-dark: #ffffff;
+  --on-success: #000000;
+  --control-bg: #ffffff;
+  --control-bg-hover: #f0f0f0;
+  --control-border: #cccccc;
+  --control-border-hover: #999999;
+  --control-text: #333333;
+  --control-text-muted: #555555;
+  --control-active-bg: #1a1a2e;
+  --shadow: rgba(0, 0, 0, 0.2);
+  --overlay: rgba(0, 0, 0, 0.6);
+  --backdrop: rgba(0, 0, 0, 0.85);
+}

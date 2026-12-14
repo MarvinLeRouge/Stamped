@@ -125,17 +125,17 @@ watch(filterOrphan, () => {
 .all-photos {
   min-width: 220px;
   max-width: 340px;
-  background: #0e0e22;
-  color: white;
+  background: var(--bg-deep);
+  color: var(--text);
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  border-left: 1px solid #2a2a4e;
+  border-left: 1px solid var(--border);
 }
 
 .all-photos__header {
   padding: 0.55rem 0.75rem 0.45rem;
-  border-bottom: 1px solid #2a2a4e;
+  border-bottom: 1px solid var(--border);
   flex-shrink: 0;
 }
 
@@ -143,7 +143,7 @@ watch(filterOrphan, () => {
   font-size: 0.8rem;
   font-weight: 600;
   letter-spacing: 0.05em;
-  color: #ccc;
+  color: var(--text-soft);
   margin-bottom: 0.4rem;
 }
 
@@ -154,9 +154,9 @@ watch(filterOrphan, () => {
 
 .all-photos__filter {
   background: none;
-  border: 1px solid #3a3a5e;
+  border: 1px solid var(--border-strong);
   border-radius: 3px;
-  color: #888;
+  color: var(--text-muted);
   cursor: pointer;
   font-size: 0.75rem;
   padding: 2px 6px;
@@ -164,20 +164,20 @@ watch(filterOrphan, () => {
 }
 
 .all-photos__filter:hover {
-  color: #ccc;
-  border-color: #5a5a8e;
+  color: var(--text-soft);
+  border-color: var(--border-strong);
 }
 
 .all-photos__filter--active {
-  background: #3b3b6e;
-  border-color: #6a6aae;
-  color: white;
+  background: var(--surface-active);
+  border-color: var(--border-strong);
+  color: var(--text);
 }
 
 .all-photos__msg {
   padding: 0.75rem 1rem;
   font-size: 0.8rem;
-  color: #888;
+  color: var(--text-muted);
 }
 
 .all-photos__list {
@@ -191,13 +191,13 @@ watch(filterOrphan, () => {
   align-items: center;
   gap: 0.5rem;
   padding: 0.4rem 0.6rem;
-  border-bottom: 1px solid #1a1a30;
+  border-bottom: 1px solid var(--border-subtle);
   cursor: pointer;
   transition: background 0.15s;
 }
 
 .all-photos__item:hover {
-  background: #2a2a4e;
+  background: var(--surface);
 }
 
 .all-photos__thumb-wrap {
@@ -216,13 +216,13 @@ watch(filterOrphan, () => {
 .all-photos__thumb--pending {
   width: 56px;
   height: 42px;
-  background: #2a2a4e;
+  background: var(--surface);
   border-radius: 3px;
   display: flex;
   align-items: center;
   justify-content: center;
   font-size: 0.8rem;
-  color: #666;
+  color: var(--text-faint);
 }
 
 .all-photos__info {
@@ -235,7 +235,7 @@ watch(filterOrphan, () => {
 
 .all-photos__date {
   font-size: 0.8rem;
-  color: #999;
+  color: var(--text-muted);
   line-height: 1.3;
   word-break: break-all;
 }
@@ -249,12 +249,12 @@ watch(filterOrphan, () => {
 }
 
 .all-photos__tag--orphan {
-  background: #f59e0b22;
-  color: #f59e0b;
+  background: color-mix(in srgb, var(--warning) 13.3%, transparent);
+  color: var(--warning);
 }
 
 .all-photos__tag--noquest {
-  background: #6366f122;
-  color: #818cf8;
+  background: color-mix(in srgb, var(--info) 13.3%, transparent);
+  color: var(--info);
 }
 </style>

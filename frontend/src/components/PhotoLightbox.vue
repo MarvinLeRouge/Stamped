@@ -28,7 +28,7 @@ onUnmounted(() => window.removeEventListener('keydown', onKeydown))
 .lightbox {
   position: fixed;
   inset: 0;
-  background: rgba(0, 0, 0, 0.85);
+  background: var(--backdrop);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -46,7 +46,7 @@ onUnmounted(() => window.removeEventListener('keydown', onKeydown))
   max-width: 90vw;
   max-height: 85vh;
   border-radius: 4px;
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6);
+  box-shadow: 0 8px 32px var(--overlay);
 }
 
 .lightbox__close {
@@ -55,7 +55,7 @@ onUnmounted(() => window.removeEventListener('keydown', onKeydown))
   right: 0;
   background: none;
   border: none;
-  color: white;
+  color: var(--on-dark);
   font-size: 1.8rem;
   line-height: 1;
   cursor: pointer;

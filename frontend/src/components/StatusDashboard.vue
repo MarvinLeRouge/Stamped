@@ -33,10 +33,10 @@ onMounted(() => store.fetch())
 }
 
 .status-error {
-  color: #f87171;
+  color: var(--error);
 }
 
 .status-warn {
-  color: #fbbf24;
+  color: var(--warning);
 }
 </style>
