@@ -31,7 +31,7 @@
 - [ ] FEAT-004 - RAW image support
 - [ ] FEAT-005 - Export (JSON, filtered GPX)
 - [ ] FEAT-006 - Activity type tagging
-- [ ] FEAT-007 - Theme tokens and light/dark themes
+- [x] FEAT-007 - Theme tokens and light/dark themes
 - [ ] FEAT-008 - Keyboard shortcuts
 - [x] DOCS-001 - Give the v3 roadmap items task IDs
 

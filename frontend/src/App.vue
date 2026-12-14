@@ -8,6 +8,7 @@ import QuestList from '@/components/QuestList.vue'
 import QuestStoryline from '@/components/QuestStoryline.vue'
 import UnquestedPanel from '@/components/UnquestedPanel.vue'
 import StatusDashboard from '@/components/StatusDashboard.vue'
+import ThemeToggle from '@/components/ThemeToggle.vue'
 import { useQuestsStore } from '@/stores/quests'
 import { useElevationStore } from '@/stores/elevation'
 
@@ -20,6 +21,7 @@ const elevationStore = useElevationStore()
     <header class="toolbar">
       <h1 class="logo">Stamped</h1>
       <StatusDashboard />
+      <ThemeToggle />
     </header>
     <div
       class="content"

@@ -1,8 +1,12 @@
 /*
  * Theme tokens: the only place in the frontend where color values live.
  * Components use var(--token); see docs/design-system.md for the token table.
+ * Dark is the default; main.ts sets data-theme on <html> from the stored choice
+ * or the system preference before the app mounts.
  */
 :root {
+  color-scheme: dark;
+
   /* Surfaces */
   --bg: #1a1a2e;
   --bg-panel: #111128;
@@ -46,4 +50,36 @@
   --shadow: rgba(0, 0, 0, 0.2);
   --overlay: rgba(0, 0, 0, 0.6);
   --backdrop: rgba(0, 0, 0, 0.85);
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+
+  --bg: #eceef4;
+  --bg-panel: #f6f7fa;
+  --bg-deep: #ffffff;
+  --surface: #e0e3ec;
+  --surface-active: #ccd1e2;
+  --surface-input: #ffffff;
+
+  --border: #d3d7e2;
+  --border-subtle: #e6e8ef;
+  --border-strong: #7c8199;
+
+  --text: #1a1a2e;
+  --text-soft: #33364a;
+  --text-muted: #555866;
+  --text-faint: #5c5f6e;
+
+  --warning: #92400e;
+  --info: #4338ca;
+  --error: #b91c1c;
+  --danger-bg: #fdecea;
+  --danger-bg-active: #f9d0cb;
+  --danger-text: #b42318;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }

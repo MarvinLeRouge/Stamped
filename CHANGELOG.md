@@ -12,6 +12,7 @@ To regenerate locally, run `npx --yes git-cliff --config cliff.toml --output CHA
 
 - *(map)* Highlight visible cluster when hovering a clustered photo
 - *(sync)* Elevation hover highlights nearest photo in storyline and map
+- *(theme)* Add a light theme with a stored toggle (FEAT-007)
 
 ### 🐛 Bug Fixes
 

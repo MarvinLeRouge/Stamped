@@ -5,28 +5,48 @@
 # Design System - Stamped
 
 **Type:** Design reference - visual conventions observed in the code.
-**Scope:** Frontend (Vue 3, plain scoped CSS per component, no CSS framework, no design tokens).
+**Scope:** Frontend (Vue 3, plain scoped CSS per component, no CSS framework, color tokens in `theme.css`).
 
-> Unlike some sibling projects, there is no formal design audit behind this document and no centralized token file (`:root` CSS variables, Tailwind config, etc.). Colors and spacing are hardcoded per component. This document records the conventions actually followed, as a baseline for consistency in future work - not a set of enforced rules.
+> There is no formal design audit behind this document. Colors are centralized as CSS variables in `frontend/src/assets/theme.css` (light and dark themes); spacing is still chosen per component. This document records the conventions actually followed, as a baseline for consistency in future work.
 
 ## Overview
 
-Stamped is a dark-themed, map-centric single page app. The map is the primary surface; side panels (quest list, storyline, status dashboard) are secondary and dense, favoring information density over decoration.
+Stamped is a map-centric single page app with a dark and a light theme. The map is the primary surface; side panels (quest list, storyline, status dashboard) are secondary and dense, favoring information density over decoration.
 
 ## Colors
 
-No shared palette or CSS custom properties exist; each component declares its own hex values in a `<style scoped>` block. Recurring values across components:
+All colors live in `frontend/src/assets/theme.css`. Components only use `var(--token)`; a test (`src/assets/__tests__/theme-tokens.spec.ts`) fails if a `.vue` file contains a color literal. The single exemption is the Leaflet GPX polyline color in `MapView.vue`, a JavaScript option that cannot read CSS variables: it repeats the `--accent` value and carries a `theme-exempt` comment.
 
-| Value | Typical use |
-|---|---|
-| `#1a1a2e`, `#1e1e38`, `#0e0e22` | Dark background surfaces |
-| `#2a2a4e`, `#3b3b6e` | Panel/card backgrounds, borders |
-| `#e85d04` | Accent / active state |
-| `#c0392b`, `#f87171`, `#ff6b6b` | Danger / destructive actions (delete) |
-| `#888`, `#666`, `#999`, `#aaa` | Secondary/muted text |
-| `#ccc`, `#f0f0f0` | Light text on dark surfaces |
+Dark values sit on `:root`; light values override them under `[data-theme='light']`. `main.ts` sets `data-theme` on `<html>` before the app mounts: the stored choice (`localStorage` key `stamped-theme`) wins, otherwise the system `prefers-color-scheme`, otherwise dark. The toolbar toggle switches the theme and stores the choice. Each theme sets `color-scheme`, and `:focus-visible` draws a 2px `--accent` ring in both.
 
-New components should reuse these values rather than introducing new ones for the same role (background, accent, danger, muted text).
+| Token | Dark | Light | Use |
+|---|---|---|---|
+| `--bg` | `#1a1a2e` | `#eceef4` | App toolbar, quest list |
+| `--bg-panel` | `#111128` | `#f6f7fa` | Storyline and unquested panels |
+| `--bg-deep` | `#0e0e22` | `#ffffff` | All-photos panel, elevation panel |
+| `--surface` | `#2a2a4e` | `#e0e3ec` | Hover, highlighted row, pending thumb |
+| `--surface-active` | `#3b3b6e` | `#ccd1e2` | Selected item, active filter |
+| `--surface-input` | `#1e1e38` | `#ffffff` | Text inputs |
+| `--border` | `#2a2a4e` | `#d3d7e2` | Panel borders, chart grid |
+| `--border-subtle` | `#1e1e38` | `#e6e8ef` | List row separators |
+| `--border-strong` | `#4a4a8e` | `#7c8199` | Input and filter borders |
+| `--text` | `#ffffff` | `#1a1a2e` | Primary text |
+| `--text-soft` | `#cccccc` | `#33364a` | Panel titles, chart cursor |
+| `--text-muted` | `#888888` | `#555866` | Secondary text, metadata |
+| `--text-faint` | `#666666` | `#5c5f6e` | Indexes, chart labels |
+| `--accent` | `#e85d04` | `#e85d04` | Active state, GPX trace, elevation line, focus ring |
+| `--warning` | `#f59e0b` | `#92400e` | Orphan marks and counts |
+| `--info` | `#818cf8` | `#4338ca` | "sans quest" tag |
+| `--success` | `#4ade80` | `#4ade80` | GPX badge |
+| `--error` | `#f87171` | `#b91c1c` | Error messages, delete hover |
+| `--danger` | `#c0392b` | `#c0392b` | Destructive action borders |
+| `--danger-bg` | `#2a1a1e` | `#fdecea` | Destructive action hover background |
+| `--danger-bg-active` | `#3b1a22` | `#f9d0cb` | Active placement button |
+| `--danger-text` | `#e06c75` | `#b42318` | Delete button |
+
+Theme-independent tokens (`--on-dark`, `--on-success`, `--control-*`, `--shadow`, `--overlay`, `--backdrop`) cover the map controls, Leaflet popups and the lightbox backdrop. They stay on Leaflet's light chrome in both themes, so the map reads the same either way.
+
+Light text tokens meet WCAG AA (4.5:1) on every light surface. `--accent` is never used as text: it only colors borders, strokes and fills (3.3:1 on light panels, enough for non-text UI). In dark mode `--text-faint` (#666) keeps today's value and stays below 4.5:1 on the panels.
 
 ## Typography
 
@@ -47,10 +67,10 @@ Component class names loosely follow BEM (`block__element--modifier`), e.g. `.st
 ## Do's and don'ts
 
 ### Do
-- Reuse an existing hex value for the same role (background, accent, danger, muted text) instead of picking a new one.
+- Use an existing theme token for the role (background, accent, danger, muted text); add a new token to both themes only when no role fits.
 - Follow the `block__element--modifier` naming pattern for new component classes.
 - Keep `border-radius` in the `2px`-`4px` range for consistency with existing components.
 
 ### Don't
 - Introduce a CSS framework or a new styling approach without prior agreement - the project intentionally has none today.
-- Add global CSS variables without also migrating existing hardcoded values, which would leave two competing systems side by side.
+- Write a color literal in a component: add or reuse a token in `theme.css` instead.

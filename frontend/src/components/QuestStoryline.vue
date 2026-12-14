@@ -264,7 +264,6 @@ watch(
   color: var(--text);
   font-size: 0.8rem;
   padding: 2px 6px;
-  outline: none;
   min-width: 0;
 }
 

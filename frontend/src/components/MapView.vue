@@ -135,7 +135,7 @@ async function refreshGpxTrace(questId: number | null): Promise<void> {
     for (const segment of data) {
       if (segment.length < 2) continue
       const line = L.polyline(segment as [number, number][], {
-        color: '#e85d04',
+        color: '#e85d04', // theme-exempt: Leaflet option, keep in sync with --accent
         weight: 3,
         opacity: 0.8,
       })
