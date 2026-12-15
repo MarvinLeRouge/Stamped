@@ -55,6 +55,7 @@ To regenerate locally, run `npx --yes git-cliff --config cliff.toml --output CHA
 - *(root)* Move French community-health docs into docs/i18n/fr
 - Align readme tagline with repository description
 - *(roadmap)* Add and tick CHORE-003 in the english roadmap
+- *(roadmap)* Give the v3 items task ids (DOCS-001)
 
 ### 🎨 Styling
 

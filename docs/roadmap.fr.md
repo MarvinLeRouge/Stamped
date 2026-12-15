@@ -25,14 +25,15 @@
 
 ## v3 - Prévu
 
-- [ ] **Timeline macro des quests** - vue pleine largeur animée remplaçant la zone content ; quests positionnées par point médian chronologique (précision jour) ; blocs à largeur fixe empilés verticalement par densité (la plus ancienne en haut) ; blocs condensés "N quests" si capacité dépassée ; zoom molette souris ; clic retour vue normale
-- [ ] Câbler la commande CLI `stamped index <path>` au pipeline d'import, ou la retirer si `POST /api/import` est jugé suffisant - actuellement un stub, voir [docs/operations.md](operations.fr.md)
-- [ ] Surveillance de dossier - import automatique à la détection de nouveaux fichiers
-- [ ] Support des fichiers RAW
-- [ ] Export (JSON, GPX filtré)
-- [ ] Tagging par type d'activité
-- [ ] Thème sombre
-- [ ] Raccourcis clavier
+- [ ] FEAT-001 - **Timeline macro des quests** - vue pleine largeur animée remplaçant la zone content ; quests positionnées par point médian chronologique (précision jour) ; blocs à largeur fixe empilés verticalement par densité (la plus ancienne en haut) ; blocs condensés "N quests" si capacité dépassée ; zoom molette souris ; clic retour vue normale
+- [ ] FEAT-002 - Câbler la commande CLI `stamped index <path>` au pipeline d'import, ou la retirer si `POST /api/import` est jugé suffisant - actuellement un stub, voir [docs/operations.md](operations.fr.md)
+- [ ] FEAT-003 - Surveillance de dossier - import automatique à la détection de nouveaux fichiers
+- [ ] FEAT-004 - Support des fichiers RAW
+- [ ] FEAT-005 - Export (JSON, GPX filtré)
+- [ ] FEAT-006 - Tagging par type d'activité
+- [ ] FEAT-007 - Tokens de thème et thèmes clair/sombre
+- [ ] FEAT-008 - Raccourcis clavier
+- [x] DOCS-001 - Attribuer des identifiants de tâche aux éléments de la v3
 
 ## Section 4 - Maintenance
 

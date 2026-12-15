@@ -25,14 +25,15 @@
 
 ## v3 - Planned
 
-- [ ] **Quest macro timeline** - full-width animated view replacing the content area; quests positioned by chronological midpoint (day precision); fixed-width blocks stacked vertically by density (oldest on top); collapsed "N quests" blocks when capacity exceeded; mouse-wheel zoom; click returns to normal view
-- [ ] Wire the `stamped index <path>` CLI command to the import pipeline, or remove it if `POST /api/import` is deemed sufficient - currently a stub, see [docs/operations.md](operations.md)
-- [ ] Folder watch - automatic import on file change
-- [ ] RAW image support
-- [ ] Export (JSON, filtered GPX)
-- [ ] Activity type tagging
-- [ ] Dark theme
-- [ ] Keyboard shortcuts
+- [ ] FEAT-001 - **Quest macro timeline** - full-width animated view replacing the content area; quests positioned by chronological midpoint (day precision); fixed-width blocks stacked vertically by density (oldest on top); collapsed "N quests" blocks when capacity exceeded; mouse-wheel zoom; click returns to normal view
+- [ ] FEAT-002 - Wire the `stamped index <path>` CLI command to the import pipeline, or remove it if `POST /api/import` is deemed sufficient - currently a stub, see [docs/operations.md](operations.md)
+- [ ] FEAT-003 - Folder watch - automatic import on file change
+- [ ] FEAT-004 - RAW image support
+- [ ] FEAT-005 - Export (JSON, filtered GPX)
+- [ ] FEAT-006 - Activity type tagging
+- [ ] FEAT-007 - Theme tokens and light/dark themes
+- [ ] FEAT-008 - Keyboard shortcuts
+- [x] DOCS-001 - Give the v3 roadmap items task IDs
 
 ## Section 4 - Maintenance
 
