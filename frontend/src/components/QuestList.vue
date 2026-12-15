@@ -73,8 +73,8 @@ function label(name: string | null, autoName: string): string {
 .quest-list {
   min-width: 180px;
   max-width: 280px;
-  background: #1a1a2e;
-  color: white;
+  background: var(--bg);
+  color: var(--text);
   display: flex;
   flex-direction: column;
   overflow: hidden;
@@ -85,19 +85,19 @@ function label(name: string | null, autoName: string): string {
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: #aaa;
+  color: var(--text-label);
   padding: 0.75rem 1rem 0.5rem;
-  border-bottom: 1px solid #2a2a4e;
+  border-bottom: 1px solid var(--border);
 }
 
 .quest-list__msg {
   padding: 0.75rem 1rem;
   font-size: 0.8rem;
-  color: #888;
+  color: var(--text-muted);
 }
 
 .quest-list__msg--error {
-  color: #f87171;
+  color: var(--error);
 }
 
 .quest-list__items {
@@ -109,16 +109,16 @@ function label(name: string | null, autoName: string): string {
 .quest-list__item {
   padding: 0.6rem 1rem;
   cursor: pointer;
-  border-bottom: 1px solid #232340;
+  border-bottom: 1px solid var(--border-row);
   transition: background 0.15s;
 }
 
 .quest-list__item:hover {
-  background: #2a2a4e;
+  background: var(--surface);
 }
 
 .quest-list__item--active {
-  background: #3b3b6e;
+  background: var(--surface-active);
 }
 
 .quest-list__name {
@@ -132,46 +132,46 @@ function label(name: string | null, autoName: string): string {
 .quest-list__meta {
   display: block;
   font-size: 0.8rem;
-  color: #888;
+  color: var(--text-muted);
   margin-top: 2px;
 }
 
 .quest-list__unquested {
   padding: 0.6rem 1rem;
   cursor: pointer;
-  border-top: 1px solid #2a2a4e;
+  border-top: 1px solid var(--border);
   transition: background 0.15s;
   flex-shrink: 0;
 }
 
 .quest-list__unquested:hover {
-  background: #2a2a4e;
+  background: var(--surface);
 }
 
 .quest-list__unquested--active {
-  background: #3b3b6e;
+  background: var(--surface-active);
 }
 
 .quest-list__all {
   padding: 0.6rem 1rem;
   cursor: pointer;
-  border-top: 1px solid #2a2a4e;
+  border-top: 1px solid var(--border);
   transition: background 0.15s;
   flex-shrink: 0;
 }
 
 .quest-list__all:hover {
-  background: #2a2a4e;
+  background: var(--surface);
 }
 
 .quest-list__all--active {
-  background: #3b3b6e;
+  background: var(--surface-active);
 }
 
 .quest-list__gpx {
   margin-left: 0.4rem;
-  background: #4ade80;
-  color: #000;
+  background: var(--success);
+  color: var(--on-success);
   border-radius: 2px;
   padding: 0 3px;
   font-size: 0.75rem;

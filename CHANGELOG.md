@@ -12,6 +12,7 @@ To regenerate locally, run `npx --yes git-cliff --config cliff.toml --output CHA
 
 - *(map)* Highlight visible cluster when hovering a clustered photo
 - *(sync)* Elevation hover highlights nearest photo in storyline and map
+- *(theme)* Add a light theme with a stored toggle (FEAT-007)
 
 ### 🐛 Bug Fixes
 
@@ -22,6 +23,12 @@ To regenerate locally, run `npx --yes git-cliff --config cliff.toml --output CHA
 - *(frontend)* Bump vitest to resolve npm audit vulnerabilities
 - *(frontend)* Resolve critical and high npm audit vulnerabilities (FIX-001)
 - *(deps)* Patch the critical cross-spawn advisory (FIX-002)
+- *(theme)* Restore the exact dark palette and give every themed token a light value (FEAT-007)
+- *(theme)* Follow system theme changes and tidy the toggle accessibility (FEAT-007)
+
+### 🚜 Refactor
+
+- *(theme)* Move colors to theme tokens (FEAT-007)
 
 ### 📚 Documentation
 

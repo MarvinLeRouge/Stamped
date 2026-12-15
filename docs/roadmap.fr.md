@@ -31,7 +31,7 @@
 - [ ] FEAT-004 - Support des fichiers RAW
 - [ ] FEAT-005 - Export (JSON, GPX filtré)
 - [ ] FEAT-006 - Tagging par type d'activité
-- [ ] FEAT-007 - Tokens de thème et thèmes clair/sombre
+- [x] FEAT-007 - Tokens de thème et thèmes clair/sombre
 - [ ] FEAT-008 - Raccourcis clavier
 - [x] DOCS-001 - Attribuer des identifiants de tâche aux éléments de la v3
 

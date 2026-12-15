@@ -31,10 +31,10 @@ const layerStore = useLayerStore()
 }
 
 .layer-selector__btn {
-  background: white;
-  border: 1px solid #ccc;
+  background: var(--control-bg);
+  border: 1px solid var(--control-border);
   border-radius: 4px;
-  color: #333;
+  color: var(--control-text);
   cursor: pointer;
   font-size: 0.75rem;
   font-weight: 600;
@@ -42,17 +42,17 @@ const layerStore = useLayerStore()
   text-align: center;
   transition: all 0.15s;
   min-width: 52px;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 1px 3px var(--shadow);
 }
 
 .layer-selector__btn:hover {
-  background: #f0f0f0;
-  border-color: #999;
+  background: var(--control-bg-hover);
+  border-color: var(--control-border-hover);
 }
 
 .layer-selector__btn--active {
-  background: #1a1a2e;
-  border-color: #1a1a2e;
-  color: white;
+  background: var(--control-active-bg);
+  border-color: var(--control-active-bg);
+  color: var(--on-dark);
 }
 </style>

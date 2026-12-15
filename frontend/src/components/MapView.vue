@@ -135,7 +135,7 @@ async function refreshGpxTrace(questId: number | null): Promise<void> {
     for (const segment of data) {
       if (segment.length < 2) continue
       const line = L.polyline(segment as [number, number][], {
-        color: '#e85d04',
+        color: '#e85d04', // theme-exempt: Leaflet option, keep in sync with --accent
         weight: 3,
         opacity: 0.8,
       })
@@ -251,8 +251,8 @@ watch(
   position: absolute;
   top: 4px;
   left: 4px;
-  background: rgba(0, 0, 0, 0.6);
-  color: white;
+  background: var(--overlay);
+  color: var(--on-dark);
   font-size: 0.8rem;
   font-weight: 700;
   padding: 1px 5px;
@@ -262,22 +262,22 @@ watch(
 .popup-date {
   margin-top: 4px;
   font-size: 0.8rem;
-  color: #555;
+  color: var(--control-text-muted);
   text-align: center;
 }
 .marker--highlighted {
-  filter: hue-rotate(160deg) brightness(1.3) drop-shadow(0 0 4px #e85d04);
+  filter: hue-rotate(160deg) brightness(1.3) drop-shadow(0 0 4px var(--accent));
   z-index: 9999 !important;
 }
 .marker-cluster.marker--highlighted div {
-  background-color: #e85d04 !important;
-  color: white !important;
+  background-color: var(--accent) !important;
+  color: var(--on-dark) !important;
   box-shadow:
-    0 0 0 4px rgba(232, 93, 4, 0.4),
-    0 0 12px 4px rgba(232, 93, 4, 0.6) !important;
+    0 0 0 4px color-mix(in srgb, var(--accent) 40%, transparent),
+    0 0 12px 4px color-mix(in srgb, var(--accent) 60%, transparent) !important;
 }
 .marker-cluster.marker--highlighted span {
-  color: white !important;
+  color: var(--on-dark) !important;
 }
 .popup-generating {
   width: 150px;
@@ -285,9 +285,9 @@ watch(
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #f0f0f0;
+  background: var(--control-bg-hover);
   border-radius: 4px;
-  color: #888;
+  color: var(--control-text-faint);
   font-size: 0.8rem;
 }
 </style>

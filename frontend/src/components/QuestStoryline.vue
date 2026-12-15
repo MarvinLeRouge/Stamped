@@ -212,12 +212,12 @@ watch(
 .storyline {
   min-width: 180px;
   max-width: 280px;
-  background: #111128;
-  color: white;
+  background: var(--bg-panel);
+  color: var(--text);
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  border-left: 1px solid #2a2a4e;
+  border-left: 1px solid var(--border);
 }
 
 .storyline__header {
@@ -225,7 +225,7 @@ watch(
   align-items: center;
   gap: 0.4rem;
   padding: 0.55rem 0.75rem 0.45rem;
-  border-bottom: 1px solid #2a2a4e;
+  border-bottom: 1px solid var(--border);
   flex-shrink: 0;
   min-height: 2.1rem;
 }
@@ -234,7 +234,7 @@ watch(
   font-size: 0.8rem;
   font-weight: 600;
   letter-spacing: 0.05em;
-  color: #ccc;
+  color: var(--text-soft);
   flex: 1;
   white-space: nowrap;
   overflow: hidden;
@@ -244,7 +244,7 @@ watch(
 .storyline__edit-btn {
   background: none;
   border: none;
-  color: #666;
+  color: var(--text-faint);
   cursor: pointer;
   font-size: 0.85rem;
   padding: 0 2px;
@@ -253,25 +253,24 @@ watch(
 }
 
 .storyline__edit-btn:hover {
-  color: #aaa;
+  color: var(--text-label);
 }
 
 .storyline__name-input {
   flex: 1;
-  background: #1e1e38;
-  border: 1px solid #4a4a8e;
+  background: var(--surface-input);
+  border: 1px solid var(--border-strong);
   border-radius: 3px;
-  color: white;
+  color: var(--text);
   font-size: 0.8rem;
   padding: 2px 6px;
-  outline: none;
   min-width: 0;
 }
 
 .storyline__msg {
   padding: 0.75rem 1rem;
   font-size: 0.8rem;
-  color: #888;
+  color: var(--text-muted);
 }
 
 .storyline__list {
@@ -285,23 +284,23 @@ watch(
   align-items: center;
   gap: 0.5rem;
   padding: 0.4rem 0.6rem;
-  border-bottom: 1px solid #1e1e38;
+  border-bottom: 1px solid var(--border-subtle);
   border-left: 3px solid transparent;
 }
 
 .storyline__item--orphan {
-  border-left-color: #f59e0b;
+  border-left-color: var(--warning);
 }
 
 .storyline__item--highlighted {
-  background: #2a2a4e;
-  border-left-color: #e85d04;
+  background: var(--surface);
+  border-left-color: var(--accent);
 }
 
 .storyline__index {
   font-size: 0.8rem;
   font-weight: 700;
-  color: #666;
+  color: var(--text-faint);
   min-width: 1.2rem;
   text-align: right;
   flex-shrink: 0;
@@ -323,13 +322,13 @@ watch(
 .storyline__thumb--pending {
   width: 56px;
   height: 42px;
-  background: #2a2a4e;
+  background: var(--surface);
   border-radius: 3px;
   display: flex;
   align-items: center;
   justify-content: center;
   font-size: 0.8rem;
-  color: #666;
+  color: var(--text-faint);
   cursor: default;
 }
 
@@ -343,7 +342,7 @@ watch(
 
 .storyline__date {
   font-size: 0.8rem;
-  color: #999;
+  color: var(--text-dim);
   line-height: 1.3;
   word-break: break-all;
 }
@@ -378,8 +377,8 @@ watch(
 }
 
 .storyline__action-btn--pin:hover {
-  border-color: #c0392b;
-  background: #2a1a1e;
+  border-color: var(--danger);
+  background: var(--danger-bg);
 }
 
 .storyline__action-btn--pin.storyline__action-btn--placed {
@@ -388,19 +387,19 @@ watch(
 
 .storyline__action-btn--active {
   opacity: 1;
-  background: #3b1a22;
-  border-color: #c0392b;
+  background: var(--danger-bg-active);
+  border-color: var(--danger);
 }
 
 .storyline__action-btn--danger {
-  color: #e06c75;
+  color: var(--danger-text);
   font-size: 0.8rem;
   font-weight: 700;
 }
 
 .storyline__action-btn--danger:hover {
-  background: #2a1a1e;
-  border-color: #c0392b;
-  color: #ff6b6b;
+  background: var(--danger-bg);
+  border-color: var(--danger);
+  color: var(--error-hover);
 }
 </style>
