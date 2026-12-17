@@ -98,6 +98,7 @@ To regenerate locally, run `npx --yes git-cliff --config cliff.toml --output CHA
 - *(security)* Leave the project out of the pip-audit export (CI-003)
 - *(coverage)* Raise the coverage floor to 85% (CI-004)
 - *(security)* Scan staged changes for secrets with gitleaks (CI-005)
+- *(github)* Adopt the standard pull request template (CHORE-007)
 ## [2.0.0] - 2026-05-21
 
 ### 🚀 Features
