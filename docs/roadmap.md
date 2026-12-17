@@ -50,3 +50,4 @@
 - [x] CI-004 - Raise the coverage floor from 80% to 85% (gates and docs)
 - [x] CI-005 - Scan staged changes for secrets with gitleaks in the pre-commit hook
 - [x] CHORE-006 - Ignore leaflet.markercluster majors in Dependabot until Leaflet 2 is stable (2.0 types need Leaflet 2, closes #106)
+- [x] CHORE-007 - Standard pull request template and PR title rule in CONTRIBUTING

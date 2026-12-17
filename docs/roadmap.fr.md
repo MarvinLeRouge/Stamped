@@ -50,3 +50,4 @@
 - [x] CI-004 - Relever le seuil de couverture de 80 % à 85 % (seuils et docs)
 - [x] CI-005 - Analyser les modifications indexées avec gitleaks dans le hook pre-commit
 - [x] CHORE-006 - Ignorer les majeures de leaflet.markercluster dans Dependabot jusqu'à la sortie stable de Leaflet 2 (les types de la 2.0 exigent Leaflet 2, ferme #106)
+- [x] CHORE-007 - Modèle de pull request standard et règle de titre de PR dans CONTRIBUTING
