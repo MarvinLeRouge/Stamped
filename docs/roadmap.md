@@ -51,3 +51,4 @@
 - [x] CI-005 - Scan staged changes for secrets with gitleaks in the pre-commit hook
 - [x] CHORE-006 - Ignore leaflet.markercluster majors in Dependabot until Leaflet 2 is stable (2.0 types need Leaflet 2, closes #106)
 - [x] CHORE-007 - Standard pull request template and PR title rule in CONTRIBUTING
+- [x] CHORE-008 - Dependabot waits 7 days before proposing a newly published version (`cooldown` on every ecosystem), against malicious or unstable releases pulled in on day one; security updates are not delayed
