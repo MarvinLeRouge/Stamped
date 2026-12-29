@@ -1,6 +1,5 @@
 codecov:
   notify:
-    after_n_builds: 2
     wait_for_ci: true
 
 flag_management:
@@ -19,7 +18,7 @@ flags:
   frontend:
     paths:
       - frontend/src/
-    carryforward: false
+    carryforward: true
     ignore:
       - "**/main.ts"
       - "**/App.vue"
@@ -31,7 +30,7 @@ flags:
   backend:
     paths:
       - backend/
-    carryforward: false
+    carryforward: true
     ignore:
       - "**/main.py"
       - "**/__init__.py"

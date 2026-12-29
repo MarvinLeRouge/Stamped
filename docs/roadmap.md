@@ -53,3 +53,4 @@
 - [x] CHORE-007 - Standard pull request template and PR title rule in CONTRIBUTING
 - [x] CHORE-008 - Dependabot waits 7 days before proposing a newly published version (`cooldown` on every ecosystem), against malicious or unstable releases pulled in on day one; security updates are not delayed
 - [x] DOCS-002 - Align the README introduction with the other portfolio projects (language menu, title, tagline, stack and quality badges, Concept)
+- [x] FIX-003 - Carry forward the coverage of the part that CI did not run (Codecov flags), so its README badge no longer shows "unknown"
