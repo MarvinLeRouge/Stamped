@@ -2,23 +2,20 @@
 
 ---
 
-# Stamped
+# 📍 Stamped
 
 > *Local-first web app that turns your photo library and GPX tracks into a personal conquest map: multi-stage import pipeline (EXIF, GPX, position interpolation, elevation), automatic trip detection, fully private. FastAPI, SQLite and Vue.js.*
 
 ![Python](https://img.shields.io/badge/Python-3.14+-3776AB?logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-0.162+-009688?logo=fastapi&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![Vue.js](https://img.shields.io/badge/Vue.js-3-4FC08D?logo=vuedotjs&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-3-003B57?logo=sqlite&logoColor=white)
 [![CI](https://github.com/MarvinLeRouge/Stamped/actions/workflows/ci.yml/badge.svg)](https://github.com/MarvinLeRouge/Stamped/actions)
-[![codecov backend](https://img.shields.io/codecov/c/github/MarvinLeRouge/Stamped?flag=backend&label=backend&logo=codecov)](https://codecov.io/gh/MarvinLeRouge/Stamped)
-[![codecov frontend](https://img.shields.io/codecov/c/github/MarvinLeRouge/Stamped?flag=frontend&label=frontend&logo=codecov)](https://codecov.io/gh/MarvinLeRouge/Stamped)
-![Tests](https://img.shields.io/badge/Tests-354%20passing-brightgreen)
+[![Backend coverage](https://img.shields.io/codecov/c/github/MarvinLeRouge/Stamped?flag=backend&label=backend&logo=codecov)](https://app.codecov.io/gh/MarvinLeRouge/Stamped)
+[![Frontend coverage](https://img.shields.io/codecov/c/github/MarvinLeRouge/Stamped?flag=frontend&label=frontend&logo=codecov)](https://app.codecov.io/gh/MarvinLeRouge/Stamped)
 [![License](https://img.shields.io/github/license/MarvinLeRouge/Stamped?cacheSeconds=3600)](LICENSE)
 
----
-
-## 💡 Concept
+## Concept
 
 Standard photo apps ask you to tag, organize and describe. Stamped doesn't. Point it at a folder, and it reads your EXIF data and GPX tracks, detects your outings automatically, places every photo on a map, and shows you the extent of your documented territory at a glance.
 
