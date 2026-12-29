@@ -63,6 +63,7 @@ To regenerate locally, run `npx --yes git-cliff --config cliff.toml --output CHA
 - Align readme tagline with repository description
 - *(roadmap)* Add and tick CHORE-003 in the english roadmap
 - *(roadmap)* Give the v3 items task ids (DOCS-001)
+- *(readme)* Align introduction with the portfolio
 
 ### 🎨 Styling
 
